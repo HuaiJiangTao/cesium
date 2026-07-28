@@ -1,1 +1,2 @@
-export const TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIyNjQ3YTJhMS1iMjc5LTQ1MWYtYjVhNS00MDdkOGZjMTdlYjAiLCJpZCI6NDYwODMwLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3ODUxMjA4NTh9.bWxioHPRy2OrxfqAfKRBsYIxuWJHzA9WrEBHBeAtLXc';
+// Vite 环境变量，以 VITE_ 前缀暴露到客户端
+export const TOKEN = import.meta.env.VITE_CESIUM_TOKEN;
